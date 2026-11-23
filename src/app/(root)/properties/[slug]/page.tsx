@@ -82,7 +82,13 @@ const PropertyImageSlider = () => {
     interest_option: Yup.string().required("Interest is required"),
     discovery_method: Yup.string().required("required"),
     description: Yup.string().required("Message is required"),
-    email: Yup.string().email("Invalid email").required("Email is required"),
+    email: Yup.string()
+      .trim()
+      .required("Email is required")
+      .matches(
+        /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/,
+        "Enter a valid email address"
+      ),
     phone: Yup.string().required("Phone is required"),
   });
   const subscribe = () => {
@@ -520,7 +526,7 @@ const PropertyImageSlider = () => {
           <Formik
             initialValues={{
               name: "",
-              emall: "",
+              email: "",
               phone: "",
               interest_option: item?.type.name,
               discovery_method: "",
@@ -529,9 +535,10 @@ const PropertyImageSlider = () => {
             }}
             validationSchema={validationSchema}
             onSubmit={(values) => {
-              console.log("Request values:", values);
+              const payload = { ...values, email: values.email.trim() };
+              console.log("Request values:", payload);
               if (values.description) {
-                enquire(values, {
+                enquire(payload, {
                   onSuccess() {
                     setRequestSent(true);
                   },
@@ -576,8 +583,8 @@ const PropertyImageSlider = () => {
 
                   <InputField
                     className="py-3"
-                    placeholder=""
-                    type="text"
+                    placeholder="name@email.com"
+                    type="email"
                     name="email"
                   />
                 </div>
