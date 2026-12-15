@@ -14,7 +14,7 @@ import { Eye } from "lucide-react";
 // export async function generateStaticParams() {
 //   try {
 //     const response = await fetch(
-//       "https://adron.microf10.sg-host.com/api/jobs-page",
+//       "https://api.adronhomes.com/api/jobs-page",
 //       {
 //         method: "GET",
 //         headers: {

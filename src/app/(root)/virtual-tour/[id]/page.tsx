@@ -8,7 +8,7 @@ import { GiStreetLight } from "react-icons/gi";
 // export async function generateStaticParams() {
 //   try {
 //     const response = await fetch(
-//       "https://adron.microf10.sg-host.com/api/virtual-tour",
+//       "https://api.adronhomes.com/api/virtual-tour",
 //       {
 //         method: "GET",
 //         headers: {
