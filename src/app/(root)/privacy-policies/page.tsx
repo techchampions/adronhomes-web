@@ -128,6 +128,34 @@ const PrivacyPage = () => {
         </div>
 
         <div className="flex flex-col bg-white rounded-[45px] md:rounded-[90px] py-10 md:py-14 w-[98%] md:w-[80%] mx-auto space-y-10 md:space-y-20 md:px-18 mb-10">
+          {/* 3rd Party Disclosure */}
+          <div>
+            <h2 className="text-2xl md:text-4xl font-bold mb-2">
+              3RD PARTY DISCLOSURE
+            </h2>
+            <h3 className="font-semibold mt-4">
+              Disclosures to Law Enforcement and Regulatory Authorities
+            </h3>
+            <p className="text-sm mb-3">
+              In accordance with the Nigeria Data Protection Act (NDPA) 2023
+            </p>
+            <p className="text-sm mb-3">
+              We may disclose your personal data—including Know-Your-Customer
+              (KYC) records, copies of government-issued identification, and
+              property transaction documents—to the Nigeria Police Force, the
+              Economic and Financial Crimes Commission (EFCC), the Special
+              Control Unit Against Money Laundering (SCUML), courts, or other
+              competent regulatory and law enforcement authorities.
+            </p>
+            <p className="text-sm">
+              We only make such disclosures where we are legally required to do
+              so or where we have a legitimate interest in assisting with a
+              verified criminal investigation, preventing fraud, or protecting
+              our legal rights, and only to the extent strictly necessary and
+              proportionate to the inquiry.
+            </p>
+          </div>
+
           {/* Information We Collect */}
           <div>
             <h2 className="text-2xl md:text-4xl font-bold mb-2">
